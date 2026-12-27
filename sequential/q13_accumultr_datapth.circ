@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Splitter">
+      <a name="bit0" val="1"/>
+      <a name="bit1" val="0"/>
+    </tool>
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate">
+      <a name="size" val="30"/>
+    </tool>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(120,240)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="RESET"/>
+    </comp>
+    <comp lib="0" loc="(150,420)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="LOAD_IMM"/>
+    </comp>
+    <comp lib="0" loc="(170,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="ENABLE"/>
+    </comp>
+    <comp lib="0" loc="(170,350)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="MODE"/>
+    </comp>
+    <comp lib="0" loc="(220,200)" name="Clock">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(220,280)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="IMM"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(300,350)" name="Bit Extender">
+      <a name="in_width" val="1"/>
+      <a name="out_width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(770,240)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(860,190)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="ACC"/>
+      <a name="type" val="output"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="1" loc="(420,290)" name="XOR Gate">
+      <a name="size" val="30"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="2" loc="(720,210)" name="Multiplexer">
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="3" loc="(540,220)" name="Adder"/>
+    <comp lib="3" loc="(840,230)" name="Comparator"/>
+    <comp lib="5" loc="(320,130)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp lib="6" loc="(930,230)" name="LED">
+      <a name="label" val="Z"/>
+    </comp>
+    <comp lib="9" loc="(135,329)" name="Text">
+      <a name="text" val="MODE(AD=0,SUB=1)"/>
+    </comp>
+    <wire from="(120,240)" to="(350,240)"/>
+    <wire from="(150,420)" to="(700,420)"/>
+    <wire from="(170,180)" to="(320,180)"/>
+    <wire from="(170,350)" to="(220,350)"/>
+    <wire from="(220,200)" to="(320,200)"/>
+    <wire from="(220,280)" to="(350,280)"/>
+    <wire from="(220,350)" to="(220,380)"/>
+    <wire from="(220,350)" to="(260,350)"/>
+    <wire from="(220,380)" to="(580,380)"/>
+    <wire from="(300,100)" to="(300,160)"/>
+    <wire from="(300,100)" to="(730,100)"/>
+    <wire from="(300,160)" to="(320,160)"/>
+    <wire from="(300,350)" to="(340,350)"/>
+    <wire from="(340,300)" to="(340,350)"/>
+    <wire from="(340,300)" to="(380,300)"/>
+    <wire from="(350,220)" to="(350,240)"/>
+    <wire from="(350,260)" to="(350,280)"/>
+    <wire from="(350,260)" to="(660,260)"/>
+    <wire from="(350,280)" to="(380,280)"/>
+    <wire from="(380,160)" to="(410,160)"/>
+    <wire from="(410,160)" to="(410,210)"/>
+    <wire from="(410,160)" to="(770,160)"/>
+    <wire from="(410,210)" to="(500,210)"/>
+    <wire from="(420,290)" to="(470,290)"/>
+    <wire from="(470,230)" to="(470,290)"/>
+    <wire from="(470,230)" to="(500,230)"/>
+    <wire from="(520,190)" to="(520,200)"/>
+    <wire from="(520,190)" to="(580,190)"/>
+    <wire from="(540,220)" to="(630,220)"/>
+    <wire from="(580,190)" to="(580,380)"/>
+    <wire from="(630,200)" to="(630,220)"/>
+    <wire from="(630,200)" to="(690,200)"/>
+    <wire from="(660,220)" to="(660,260)"/>
+    <wire from="(660,220)" to="(690,220)"/>
+    <wire from="(700,230)" to="(700,420)"/>
+    <wire from="(720,210)" to="(730,210)"/>
+    <wire from="(730,100)" to="(730,210)"/>
+    <wire from="(770,160)" to="(770,190)"/>
+    <wire from="(770,190)" to="(770,220)"/>
+    <wire from="(770,190)" to="(860,190)"/>
+    <wire from="(770,220)" to="(800,220)"/>
+    <wire from="(770,240)" to="(800,240)"/>
+    <wire from="(840,230)" to="(930,230)"/>
+  </circuit>
+</project>

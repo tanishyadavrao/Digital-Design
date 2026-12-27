@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(330,170)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(90,130)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(90,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="C"/>
+    </comp>
+    <comp lib="0" loc="(90,230)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="D"/>
+    </comp>
+    <comp lib="0" loc="(90,80)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="1" loc="(450,120)" name="XOR Gate">
+      <a name="inputs" val="5"/>
+    </comp>
+    <comp lib="1" loc="(450,290)" name="XOR Gate">
+      <a name="inputs" val="4"/>
+    </comp>
+    <comp lib="6" loc="(620,120)" name="LED"/>
+    <comp lib="6" loc="(630,290)" name="LED"/>
+    <comp lib="9" loc="(301,193)" name="Text">
+      <a name="text" val="PARITY RECEIVED"/>
+    </comp>
+    <comp lib="9" loc="(501,107)" name="Text">
+      <a name="text" val="ERROR FLAG"/>
+    </comp>
+    <comp lib="9" loc="(531,270)" name="Text">
+      <a name="text" val="PARITY"/>
+    </comp>
+    <wire from="(100,230)" to="(100,310)"/>
+    <wire from="(100,230)" to="(220,230)"/>
+    <wire from="(100,310)" to="(390,310)"/>
+    <wire from="(110,180)" to="(110,300)"/>
+    <wire from="(110,180)" to="(200,180)"/>
+    <wire from="(110,300)" to="(390,300)"/>
+    <wire from="(120,130)" to="(120,280)"/>
+    <wire from="(120,130)" to="(190,130)"/>
+    <wire from="(120,280)" to="(390,280)"/>
+    <wire from="(130,270)" to="(390,270)"/>
+    <wire from="(130,80)" to="(130,270)"/>
+    <wire from="(130,80)" to="(190,80)"/>
+    <wire from="(190,100)" to="(390,100)"/>
+    <wire from="(190,110)" to="(190,130)"/>
+    <wire from="(190,110)" to="(390,110)"/>
+    <wire from="(190,80)" to="(190,100)"/>
+    <wire from="(200,120)" to="(200,180)"/>
+    <wire from="(200,120)" to="(390,120)"/>
+    <wire from="(220,130)" to="(220,230)"/>
+    <wire from="(220,130)" to="(390,130)"/>
+    <wire from="(330,170)" to="(340,170)"/>
+    <wire from="(340,140)" to="(340,170)"/>
+    <wire from="(340,140)" to="(390,140)"/>
+    <wire from="(450,120)" to="(620,120)"/>
+    <wire from="(450,290)" to="(630,290)"/>
+    <wire from="(90,130)" to="(120,130)"/>
+    <wire from="(90,180)" to="(110,180)"/>
+    <wire from="(90,230)" to="(100,230)"/>
+    <wire from="(90,80)" to="(130,80)"/>
+  </circuit>
+</project>
